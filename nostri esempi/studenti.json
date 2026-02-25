@@ -1,0 +1,39 @@
+[
+  {
+    "nome": "Marco Rossi",
+    "matricola": "12345",
+    "esami_completati": ["Analisi 1", "Fisica 1", "Informatica"]
+  },
+  {
+    "nome": "Sofia Bianchi",
+    "matricola": "12346",
+    "esami_completati": [
+      { "materia": "Basi di Dati", "voto": 30, "data": "2023-10-12" },
+      { "materia": "Sistemi Operativi", "voto": 28, "data": "2024-01-20" }
+    ]
+  },
+  {
+    "nome": "Luca Verdi",
+    "matricola": "12347",
+    "esami_completati": {
+      "totale": 2,
+      "elenco": ["Chimica", "Biologia"],
+      "media": 27.5
+    }
+  },
+  {
+    "nome": "Giulia Neri",
+    "matricola": "12348",
+    "esami_completati": [
+      {
+        "materia": "Architettura",
+        "dettagli": { "cfu": 6, "docente": "Prof. Smith", "lode": true }
+      }
+    ]
+  },
+  {
+    "nome": "Alessio Gallo",
+    "matricola": "12349",
+    "esami_completati": "Tutti i crediti del primo anno conseguiti"
+  }
+]
